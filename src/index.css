@@ -1,13 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+.div-el {
+  margin: 20px auto;
+  max-width: 900px;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.title_el {
+  font-size: 40px;
+  color: rgb(28, 27, 27);
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.details-budget {
+  display: flex;
+  flex-direction: column;
+  background-color: #3d6678;
+  padding: 20px;
+  font-size: 20px;
+  text-align: center;
+  border-radius: 12px;
+  color: white;
+}
+
+.balance-income {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 15px;
+  gap: 20px;
+}
+
+.h2 {
+  margin-bottom: 15px;
+  color: #277da1;
+  font-size: 30px;
+}
+
+.income {
+  background-color: white;
+  color: #277da1;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.expense {
+  background-color: white;
+  color: red;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.addTrans-display-div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 10px;
+  font-size: 18px;
+  gap: 30px;
+  align-items: start;
+}
+
+.display-trans {
+  margin-top: 20px;
+  padding: 20px;
+  font-size: 20px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.addTrans {
+  margin-top: 20px;
+  padding: 30px;
+  background-color: rgb(220, 219, 219);
+  border-radius: 5px;
+  box-shadow: 3px 5px 4px gray;
+}
+
+.form {
+  font-size: 22px;
+}
+
+.form input {
+  height: 40px;
+  margin-left: 5px;
+  margin-bottom: 12px;
+  text-align: center;
+  width: 100%;
+  border-radius: 12px;
+  font-size: 17px;
+}
+
+.form,
+label,
+input {
+  display: flex;
+  flex-direction: column;
+}
+
+.form select {
+  width: 100%;
+  height: 30px;
+  border-radius: 5px;
+  font-size: 19px;
+}
+
+.button {
+  background-color: #277da1;
+  color: white;
+  padding: 12px 15px;
+  margin-top: 20px;
+  border-radius: 12px;
+  font-size: 22px;
+  border: none;
+}
+
+.item-list-income {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  border-radius: 5px;
+  border-right: 5px solid #277da1;
+  padding: 10px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  box-shadow: 3px 3px 3px rgb(216, 215, 215);
+}
+
+.item-list-expense {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  border-radius: 5px;
+  padding: 10px;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  border-right: 5px solid red;
+  box-shadow: 3px 3px 3px 0px rgb(216, 215, 215);
+}
+
+.sort-el-div {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  font-size: 20px;
+  padding: 5px;
+}
+
+.sort-el-div label {
+  color: #277da1;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.sort-el-div select {
+  font-size: 15px;
 }
